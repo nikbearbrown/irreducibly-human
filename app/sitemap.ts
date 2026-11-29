@@ -99,5 +99,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // If database is not configured, just return static pages
   }
 
-  return [...entries, ...courseUrls]
+  const researchUrls: MetadataRoute.Sitemap = [
+    { url: `${researchBaseUrl}/research`, changeFrequency: 'monthly', priority: 0.8 },
+    ...researchPapers.map(({ slug }) => ({
+      url: `${researchBaseUrl}/research/${slug}`, changeFrequency: 'monthly' as const, priority: 0.7,
+    })),
+  ]
+
+  return [...entries, ...courseUrls, ...researchUrls]
 }
