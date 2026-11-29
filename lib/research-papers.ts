@@ -1,4 +1,10 @@
 export const researchBaseUrl = 'https://www.irreducibly.xyz'
+export const workLexiconLinks = {
+  draft: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/Papers/irreducibly-human-work-lexicon-an-auditable-vocabulary-for-matching-skills-across-job-postings-and-curricula/critiq-output/work-lexicon-draft.md',
+  critique: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/Papers/irreducibly-human-work-lexicon-an-auditable-vocabulary-for-matching-skills-across-job-postings-and-curricula/critiq-output/work-lexicon-review.md',
+  repository: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon',
+  replication: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/tree/main/replication',
+} as const
 
 type Paper = {
   slug: string
@@ -44,15 +50,17 @@ export const researchPapers: readonly Paper[] = [
   {
     slug: 'irreducibly-human-work-lexicon',
     title: 'Irreducibly Human Work Lexicon',
-    subtitle: 'An auditable vocabulary for describing skills and other requirements across sources',
-    status: 'Draft v0.2 · Not for submission',
+    subtitle: 'An Auditable Vocabulary for Matching Skills Across Job Postings and Curricula',
+    status: 'Revised rough manuscript · Held-out evaluation pending',
     summary: 'A vocabulary and evidence format for describing work requirements that are phrased differently across sources.',
     question: 'How can reviewers compare terms for work and skills without assuming that similar wording means the same thing?',
     approach: 'The project records terms and their source evidence in a shared entry format. Its replication instructions support independent versions that can be compared before reconciliation.',
-    evidence: 'The public manuscript is a rough draft and resource audit, not an independently validated vocabulary or a published paper. Read the contribution and replication instructions before comparing model outputs.',
+    evidence: 'The revised rough manuscript is not a published paper. Held-out evaluation is pending. Independent drafters should start with the blind replication kit instead of opening the draft or critique.',
     links: [
-      { label: 'Open manuscript v0.2', href: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/Papers/irreducibly-human-work-lexicon-an-auditable-vocabulary-for-matching-skills-across-job-postings-and-curricula/manuscript.md' },
-      { label: 'Open the lexicon and replication instructions', href: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon' },
+      { label: 'Start with the blind replication kit (independent drafters)', href: workLexiconLinks.replication },
+      { label: 'Read the revised rough manuscript', href: workLexiconLinks.draft },
+      { label: 'Read the critique', href: workLexiconLinks.critique },
+      { label: 'Browse the lexicon repository', href: workLexiconLinks.repository },
     ],
   },
 ]

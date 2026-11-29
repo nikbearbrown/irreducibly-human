@@ -1,3 +1,4 @@
+import { workLexiconLinks } from '@/lib/research-papers'
 import Link from 'next/link'
 
 const buttonStyles =
@@ -44,8 +45,8 @@ export default function Home() {
                 That&apos;s the point.
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
-                <Link href="/idea" className={buttonStyles}>
-                  Read the Idea
+                <Link href="/research/irreducibly-human-work-lexicon" className={buttonStyles}>
+                  Explore the Work Lexicon
                 </Link>
                 <Link href="/onet" className={buttonOutline}>
                   Open the AI Exposure Explorer
@@ -65,6 +66,35 @@ export default function Home() {
               />
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Featured work */}
+      <section id="featured-work" aria-labelledby="featured-work-title" className="w-full border-t py-12 md:py-16">
+        <div className="container mx-auto px-4 md:px-6">
+          <h2 id="featured-work-title" className="mb-3 text-3xl font-bold tracking-tight md:text-4xl">Explore the work</h2>
+          <p className="mb-8 max-w-2xl text-lg text-muted-foreground">A research vocabulary for comparing work requirements and a tool for exploring occupational data.</p>
+          <div className="grid gap-6 md:grid-cols-2">
+            <article className="rounded-lg border bg-card p-5 md:p-7">
+              <p className="text-sm font-semibold text-muted-foreground">Research resource · Revised rough manuscript</p>
+              <h3 className="mt-3 text-2xl font-bold"><Link className="hover:underline focus-visible:underline underline-offset-4" href="/research/irreducibly-human-work-lexicon">Irreducibly Human Work Lexicon</Link></h3>
+              <p className="mt-2 font-medium">An Auditable Vocabulary for Matching Skills Across Job Postings and Curricula</p>
+              <p className="mt-3 text-muted-foreground">Held-out evaluation is pending. Independent drafters should use the <a href={workLexiconLinks.replication} className="underline underline-offset-4">blind replication kit</a> before reading the draft or critique.</p>
+              <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-medium">
+                <li><a href={workLexiconLinks.draft} className="underline underline-offset-4">Revised draft</a></li>
+                <li><a href={workLexiconLinks.critique} className="underline underline-offset-4">Critique</a></li>
+                <li><a href={workLexiconLinks.repository} className="underline underline-offset-4">GitHub repository</a></li>
+              </ul>
+            </article>
+            <article className="rounded-lg border bg-card p-5 md:p-7">
+              <p className="text-sm font-semibold text-muted-foreground">Interactive research tool</p>
+              <h3 className="mt-3 text-2xl font-bold">AI Exposure Explorer</h3>
+              <p className="mt-3 text-muted-foreground">Compare occupations, employment trends and abilities using U.S. Bureau of Labor Statistics and O*NET data. Exposure is not a measure of jobs lost.</p>
+              <p className="mt-3 text-sm text-muted-foreground">Built by Abisha Vadukoot, Milivoje (Mickey) Davidovic, and Nik Bear Brown.</p>
+              <Link href="/onet" className={buttonStyles + ' mt-5'}>Open the AI Exposure Explorer</Link>
+            </article>
+          </div>
+          <Link href="/research" className="mt-6 inline-block text-sm font-medium underline underline-offset-4">View all research papers</Link>
         </div>
       </section>
 
@@ -101,34 +131,6 @@ export default function Home() {
               The Full Taxonomy →
             </Link>
           </div>
-        </div>
-      </section>
-
-      {/* AI Exposure Explorer Section */}
-      <section className="w-full py-16 md:py-24 bg-foreground text-background">
-        <div className="container px-4 md:px-6 mx-auto text-center max-w-3xl">
-          <h2 className="text-sm font-semibold tracking-widest uppercase text-background/60 mb-3">
-            The First Instrument
-          </h2>
-          <h3 className="text-3xl font-bold tracking-tighter sm:text-4xl mb-6">
-            The AI Exposure Explorer
-          </h3>
-          <p className="text-lg text-background/80 leading-relaxed mb-4">
-            The tiers are a claim, and claims should be testable. The Explorer is the first real
-            tool built to look: pick any two occupations and compare their employment trends
-            against major AI milestones, then compare the human abilities each job leans on —
-            and ask which of those abilities machines have actually reached.
-          </p>
-          <p className="text-sm text-background/60 mb-10">
-            Built by Abisha Vadukoot, Milivoje (Mickey) Davidovic, and Nik Bear Brown, with data
-            from O*NET and the U.S. Bureau of Labor Statistics (BLS).
-          </p>
-          <Link
-            href="/onet"
-            className="inline-flex h-10 items-center justify-center rounded-md px-8 text-sm font-bold tracking-wide transition-colors bg-background text-foreground shadow hover:bg-background/90"
-          >
-            OPEN THE EXPLORER
-          </Link>
         </div>
       </section>
 
