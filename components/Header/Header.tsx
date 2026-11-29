@@ -10,6 +10,7 @@ import ThemeToggle from '@/components/ThemeToggle'
 const NAV_ITEMS = [
   { name: 'Home', href: '/' },
   { name: 'The Idea', href: '/idea' },
+  { name: 'Research', href: '/research' },
   { name: 'AI Exposure Explorer', href: '/onet' },
 ]
 
@@ -50,7 +51,7 @@ export default function Header() {
                 href={item.href}
                 className={cn(
                   'text-sm font-medium transition-colors hover:text-foreground/80',
-                  pathname === item.href ? 'text-foreground' : 'text-foreground/60',
+                  (pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href + '/'))) ? 'text-foreground' : 'text-foreground/60',
                 )}
               >
                 {item.name}
@@ -98,7 +99,7 @@ export default function Header() {
                   href={item.href}
                   className={cn(
                     'text-base font-medium transition-colors hover:text-foreground/80',
-                    pathname === item.href ? 'text-foreground' : 'text-foreground/60',
+                    (pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href + '/'))) ? 'text-foreground' : 'text-foreground/60',
                   )}
                   onClick={() => setIsMenuOpen(false)}
                 >

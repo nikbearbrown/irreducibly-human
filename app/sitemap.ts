@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import { neon } from '@neondatabase/serverless'
 import path from 'path'
 import { scanCourses, scanLessons } from '@/lib/courses'
+import { researchBaseUrl, researchPapers } from '@/lib/research-papers'
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://irreduciblyhuman.xyz'
 
