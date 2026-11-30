@@ -5,7 +5,7 @@ import SecondaryButton from "@/components/ui/secondary-button";
 
 export const metadata: Metadata = {
   title: "Ethical Play and Moral Imagination - Irreducibly Human",
-  description: "Tier 3 depth. Ethical frameworks as game mechanics. The AI Ethical Auditor session. The gap between structural analysis and felt moral weight.",
+  description: "Focus: Facet 3. Ethical frameworks as game mechanics. The AI Ethical Auditor session. The gap between structural analysis and felt moral weight.",
 };
 
 export default function EthicalPlayPage() {
@@ -14,7 +14,7 @@ export default function EthicalPlayPage() {
       <div className="max-w-4xl mx-auto">
         {/* ===== HERO SECTION ===== */}
         <div className="mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 3 · Tier 3</p>
+          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 3 · Facet 3</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Ethical Play and Moral Imagination</h1>
           <p className="text-xl text-muted-foreground mb-8">
             Moral reasoning under uncertainty, value pluralism, and the limits of rule-based ethics. This course develops the capacity for ethical judgment that cannot be reduced to optimization or alignment — the gap between structural analysis and felt moral weight.

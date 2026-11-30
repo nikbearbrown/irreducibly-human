@@ -3,7 +3,7 @@ import Link from 'next/link'
 export const metadata = {
   title: 'The Idea — Irreducibly Human',
   description:
-    'The Irreducibly Human thesis and the seven-tier taxonomy of human intelligence: which cognitive capacities machines can replicate, which they cannot, and why the difference should reorganize what we teach.',
+    'The Irreducibly Human thesis and the seven-facet framework of human intelligence: which cognitive capacities machines can replicate, which they cannot, and why the difference should reorganize what we teach.',
 }
 
 const buttonStyles =
@@ -12,7 +12,7 @@ const buttonStyles =
 const buttonOutline =
   'inline-flex h-10 items-center justify-center rounded-md px-8 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground'
 
-interface Tier {
+interface Facet {
   number: number
   name: string
   machines: string
@@ -21,7 +21,7 @@ interface Tier {
   core: boolean
 }
 
-const TIERS: Tier[] = [
+const FACETS: Facet[] = [
   {
     number: 1,
     name: 'Pattern & Association',
@@ -82,7 +82,7 @@ const TIERS: Tier[] = [
     machines: 'Absent',
     detail:
       'Interpretive judgment, values integration, the capacity to know which question is worth asking. These require a self that machines do not have.',
-    implication: 'High priority. The least-taught tier of all.',
+    implication: 'High priority. The least-taught facet of all.',
     core: true,
   },
 ]
@@ -119,35 +119,35 @@ export default function IdeaPage() {
         <div className="container px-4 md:px-6 mx-auto">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <h2 className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">
-              The Seven Tiers
+              The Seven Facets
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              A taxonomy of human intelligence, organized by how far machines have reached into
-              each tier. The first three are where machines compete or convincingly imitate.
-              The last four — highlighted — are where they have not arrived, and where the
-              educational payoff is highest.
+              The seven facets describe different kinds of human intelligence. Their numbers serve
+              as references, not ranks. Machines compete or convincingly imitate some human
+              abilities in the first three shown here. The four highlighted facets are where
+              machines fall short and where the curriculum focuses.
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 max-w-5xl mx-auto">
-            {TIERS.map((tier) => (
+            {FACETS.map((facet) => (
               <div
-                key={tier.number}
+                key={facet.number}
                 className={
-                  tier.core
+                  facet.core
                     ? 'rounded-lg border-2 border-foreground bg-card p-6 shadow-sm flex flex-col'
                     : 'rounded-lg border bg-card p-6 shadow-sm flex flex-col opacity-80'
                 }
               >
                 <div className="flex items-baseline justify-between mb-2">
                   <h3 className="text-lg font-bold tracking-wide">
-                    Tier {tier.number} — {tier.name}
+                    Facet {facet.number} — {facet.name}
                   </h3>
                 </div>
                 <p className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-3">
-                  Machines: {tier.machines}
+                  Machines: {facet.machines}
                 </p>
-                <p className="text-muted-foreground leading-relaxed flex-1 mb-4">{tier.detail}</p>
-                <p className="text-sm font-medium">{tier.implication}</p>
+                <p className="text-muted-foreground leading-relaxed flex-1 mb-4">{facet.detail}</p>
+                <p className="text-sm font-medium">{facet.implication}</p>
               </div>
             ))}
           </div>
@@ -185,8 +185,7 @@ export default function IdeaPage() {
             The AI Exposure Explorer
           </h3>
           <p className="text-lg text-background/80 leading-relaxed mb-10">
-            The tiers are a claim, and claims should be testable. The AI Exposure Explorer puts
-            the thesis against real labor data: pick any two occupations and compare their
+            The AI Exposure Explorer lets you examine the framework alongside real labor data: pick any two occupations and compare their
             employment trends against major AI milestones, then compare the human abilities each
             job leans on — asking which of those abilities machines have reached, and which they
             haven&apos;t.

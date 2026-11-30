@@ -125,11 +125,11 @@ Ordered roughly by value.
 
 ### Content
 - **Wording review:** the glossary definitions and interpretive framing in `lib/onet-glossary.ts`, plus the page intro copy, are drafted and pending review in the program's voice (Prof. Brown).
-- **Occupation → tier mapping:** the curriculum's 7-tier cognition taxonomy classifies *capacities*, not occupations. There is no occupation→tier data, so the tier subtitles on Chart 1 are hand-authored for the demo pair only. A real, sourced mapping is an editorial decision that's currently deferred.
+- **Occupation → facet mapping:** the curriculum's 7-facet cognition taxonomy classifies *capacities*, not occupations. There is no occupation→facet data, so the facet subtitles on Chart 1 are hand-authored for the demo pair only. A real, sourced mapping is an editorial decision that's currently deferred.
 
 ### Features
 - **Ability sort control (Chart 2):** a button beside the category tabs to sort the active category by Occupation 1's own 0–7 level, for "what does *this* job need most" reading.
-- **Per-ability automatability tag (Level C):** tagging each ability with how automatable it is — deferred until there's a sourced ability→tier mapping to back it.
+- **Per-ability automatability tag (Level C):** tagging each ability with how automatable it is — deferred until there's a sourced ability→facet mapping to back it.
 
 ### Polish / tech debt
 - **Sizing pass:** bake in the "~80% zoom" feel that looked best in review (a fixed ~20% reduction of chart chrome), and decide charts-only vs whole-page.

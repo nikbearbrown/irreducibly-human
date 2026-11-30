@@ -34,7 +34,7 @@ export interface EmploymentChartProps {
   data: EmploymentChartData
   width?: number
   height?: number
-  // Optional per-occupation subtitle (e.g. tier description), keyed by soc_code.
+  // Optional per-occupation subtitle (e.g. facet description), keyed by soc_code.
   // Kept as a prop — NOT hardcoded — so the component stays occupation-agnostic.
   subtitles?: Record<string, string>
   // Optional explicit per-occupation line colors, keyed by soc_code. When given,

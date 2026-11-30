@@ -5,7 +5,7 @@ import SecondaryButton from "@/components/ui/secondary-button";
 
 export const metadata: Metadata = {
   title: "AIMagineering: Creative Intelligence - Irreducibly Human",
-  description: "The Full Design Pipeline. Tier 4 depth. Empathize, Define, Ideate, Prototype, Test, Commit — the Commit stage that Design Thinking omits.",
+  description: "The Full Design Pipeline. Focus: Facet 4. Empathize, Define, Ideate, Prototype, Test, Commit — the Commit stage that Design Thinking omits.",
 };
 
 export default function AIMagineeringPage() {
@@ -14,7 +14,7 @@ export default function AIMagineeringPage() {
       <div className="max-w-4xl mx-auto">
         {/* ===== HERO SECTION ===== */}
         <div className="mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 4 · Tier 4</p>
+          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 4 · Facet 4</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">AIMagineering: The Full Design Pipeline</h1>
           <p className="text-xl text-muted-foreground mb-8">
             Generative AI produces outputs. Humans produce meaning. This course covers the full design pipeline — including the Commit stage that standard Design Thinking omits — and the difference between novelty and genuine originality.

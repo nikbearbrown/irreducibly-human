@@ -5,7 +5,7 @@ import SecondaryButton from "@/components/ui/secondary-button";
 
 export const metadata: Metadata = {
   title: "Embodied Teaching and Mentorship - Irreducibly Human",
-  description: "Tier 2 depth. AI integration planning for domains where learning happens in the body. The handoff vs. protect distinction.",
+  description: "Focus: Facet 2. AI integration planning for domains where learning happens in the body. The handoff vs. protect distinction.",
 };
 
 export default function EmbodiedTeachingPage() {
@@ -14,7 +14,7 @@ export default function EmbodiedTeachingPage() {
       <div className="max-w-4xl mx-auto">
         {/* ===== HERO SECTION ===== */}
         <div className="mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 5 · Tier 2</p>
+          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 5 · Facet 2</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Embodied Teaching and Mentorship</h1>
           <p className="text-xl text-muted-foreground mb-8">
             Teaching is irreducibly human. This course covers presence, improvisation, emotional attunement, and the embodied skills that make mentorship effective — none of which transfer to a language model. Students develop AI integration plans for domains where learning happens in the body.
@@ -63,7 +63,7 @@ export default function EmbodiedTeachingPage() {
               </p>
 
               <p>
-                This course operates at Tier 2 depth because the skills it addresses are among the most obviously irreducible. No AI system can physically demonstrate a technique, feel a student&apos;s tension, or adjust a hand position. The pedagogical challenge is not whether AI can replace embodied teaching — it clearly cannot — but how to integrate AI tools without eroding the embodied core.
+                This course focuses on Facet 2 because the skills it addresses are among the most obviously irreducible. No AI system can physically demonstrate a technique, feel a student&apos;s tension, or adjust a hand position. The pedagogical challenge is not whether AI can replace embodied teaching — it clearly cannot — but how to integrate AI tools without eroding the embodied core.
               </p>
 
               <div className="grid md:grid-cols-2 gap-6 my-8">

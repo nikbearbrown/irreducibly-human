@@ -14,11 +14,11 @@ export const metadata = {
     'Compare two occupations: how their employment has moved since 2018 against major AI milestones, and the human abilities each job relies on.',
 }
 
-// Tier subtitles are hand-authored for the demo pair only; they key by SOC, so
+// Facet subtitles are hand-authored for the demo pair only; they key by SOC, so
 // any occupation without an entry simply shows no subtitle (auto-drops).
 const SUBTITLES: Record<string, string> = {
-  '15-1252': 'Tier 4/5 — design, architecture, judgment',
-  '15-1251': 'Tier 1 — implementing specifications into code',
+  '15-1252': 'Facets 4 and 5 — design, architecture, judgment',
+  '15-1251': 'Facet 1 — implementing specifications into code',
 }
 
 // Default occupation pair when the URL has no ?soc. Order is positional:
@@ -179,7 +179,7 @@ export default async function AIExposureExplorerPage({
               major AI milestones (Chart 1), and the human abilities each job leans on (Chart 2). The lens is the
               Irreducibly Human question of which abilities are hardest for AI to replicate — the{' '}
               <a href="/idea" style={{ color: 'hsl(var(--foreground))', textDecoration: 'underline' }}>
-                seven-tier taxonomy
+                seven-facet framework
               </a>{' '}
               explains the idea behind the tool.
             </p>

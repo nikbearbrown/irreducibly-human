@@ -5,7 +5,7 @@ import SecondaryButton from "@/components/ui/secondary-button";
 
 export const metadata: Metadata = {
   title: "BotSpeak: Fluency in AI Communication - Irreducibly Human",
-  description: "The Nine Pillars of AI Fluency. Tier 4 depth. Five Modes framework, tier taxonomy, AI collaboration as professional competency. The series entry point.",
+  description: "The Nine Pillars of AI Fluency. Focus: Facet 4. Five Modes, seven facets of human intelligence, AI collaboration as professional competency. The series entry point.",
 };
 
 export default function BotSpeakPage() {
@@ -14,7 +14,7 @@ export default function BotSpeakPage() {
       <div className="max-w-4xl mx-auto">
         {/* ===== HERO SECTION ===== */}
         <div className="mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 1 · Tier 4</p>
+          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 1 · Facet 4</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">BotSpeak: The Nine Pillars of AI Fluency</h1>
           <p className="text-xl text-muted-foreground mb-8">
             How to talk to machines — and know when they&apos;re talking past you. This is the series entry point: the course that establishes AI collaboration as a professional competency, not a novelty.
@@ -55,16 +55,16 @@ export default function BotSpeakPage() {
             </div>
           </section>
 
-          {/* ===== TIER TAXONOMY ===== */}
+          {/* ===== SEVEN-FACET FRAMEWORK ===== */}
           <section>
-            <h2 className="text-3xl font-bold mb-6">The Tier Taxonomy</h2>
+            <h2 className="text-3xl font-bold mb-6">The Seven-Facet Framework</h2>
             <div className="prose prose-lg dark:prose-invert max-w-none">
               <p>
-                Not all human capacities are equally resistant to automation. The tier taxonomy provides a framework for assessing which skills AI can approximate, which it can assist, and which remain entirely beyond its reach.
+                Not all human capacities are equally resistant to automation. The seven facets help students assess which skills AI can approximate, which it can assist, and which remain entirely beyond its reach.
               </p>
 
               <p>
-                BotSpeak introduces this taxonomy at Tier 4 depth — meaning students engage with the material at a level that requires genuine critical analysis, not just recall or application. The taxonomy itself becomes a tool for evaluating every subsequent course in the series.
+                BotSpeak introduces this taxonomy through Facet 4: students practice critical analysis, not just recall or application. The taxonomy itself becomes a tool for evaluating every subsequent course in the series.
               </p>
 
               <div className="grid md:grid-cols-2 gap-6 my-8">

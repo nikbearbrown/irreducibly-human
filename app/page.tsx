@@ -11,15 +11,15 @@ const buttonOutline =
 // Leave empty until the video is live — the section below renders only when set.
 const EXPLORER_VIDEO_ID = ''
 
-// Compact tier strip for the home page — the full treatment lives at /idea.
-const TIER_STRIP = [
-  { tier: 'Tier 1 — Pattern & Association', status: 'Machines: superhuman', core: false },
-  { tier: 'Tier 2 — Embodied & Sensorimotor', status: 'Machines: improving, bounded', core: false },
-  { tier: 'Tier 3 — Social & Personal', status: 'Machines: simulacra only', core: false },
-  { tier: 'Tier 4 — Metacognitive & Supervisory', status: 'Machines: weak', core: true },
-  { tier: 'Tier 5 — Causal & Counterfactual', status: 'Machines: unreliable', core: true },
-  { tier: 'Tier 6 — Collective & Distributed', status: 'Machines: absent', core: true },
-  { tier: 'Tier 7 — Existential & Wisdom', status: 'Machines: absent', core: true },
+// Compact facet strip for the home page — the full treatment lives at /idea.
+const FACET_STRIP = [
+  { facet: 'Facet 1 — Pattern & Association', status: 'Machines: superhuman', core: false },
+  { facet: 'Facet 2 — Embodied & Sensorimotor', status: 'Machines: improving, bounded', core: false },
+  { facet: 'Facet 3 — Social & Personal', status: 'Machines: simulacra only', core: false },
+  { facet: 'Facet 4 — Metacognitive & Supervisory', status: 'Machines: weak', core: true },
+  { facet: 'Facet 5 — Causal & Counterfactual', status: 'Machines: unreliable', core: true },
+  { facet: 'Facet 6 — Collective & Distributed', status: 'Machines: absent', core: true },
+  { facet: 'Facet 7 — Existential & Wisdom', status: 'Machines: absent', core: true },
 ]
 
 export default function Home() {
@@ -39,7 +39,7 @@ export default function Home() {
               <p className="max-w-[540px] text-lg leading-relaxed">
                 There is a set of cognitive capacities that machines cannot reliably perform —
                 and that no standard curriculum teaches systematically. Irreducibly Human names
-                them in a seven-tier taxonomy, teaches them, and tests the claim against real
+                them in a seven-facet framework, teaches them, and tests the claim against real
                 labor data. The argument evolves through conversation with conversational AI.
                 What you&apos;re looking at is the working document, not the finished product.
                 That&apos;s the point.
@@ -106,29 +106,29 @@ export default function Home() {
               The Idea
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Human intelligence, organized into seven tiers by how far machines have reached
-              into each. Three tiers where machines compete or convincingly imitate. Four —
-              highlighted — where they have not arrived. Those four are the curriculum.
+              Seven facets describe different kinds of human intelligence. In the first three shown
+              here, machines compete or convincingly imitate some human abilities. The four
+              highlighted facets, where machines fall short, are the focus of the curriculum.
             </p>
           </div>
           <div className="max-w-2xl mx-auto space-y-2 mb-10">
-            {TIER_STRIP.map((t) => (
+            {FACET_STRIP.map((t) => (
               <div
-                key={t.tier}
+                key={t.facet}
                 className={
                   t.core
                     ? 'flex flex-wrap items-baseline justify-between gap-2 rounded-md border-2 border-foreground bg-card px-5 py-3'
                     : 'flex flex-wrap items-baseline justify-between gap-2 rounded-md border bg-card px-5 py-3 opacity-70'
                 }
               >
-                <span className="font-medium">{t.tier}</span>
+                <span className="font-medium">{t.facet}</span>
                 <span className="text-sm text-muted-foreground uppercase tracking-wider">{t.status}</span>
               </div>
             ))}
           </div>
           <div className="text-center">
             <Link href="/idea" className={buttonStyles}>
-              The Full Taxonomy →
+              Explore the Seven Facets →
             </Link>
           </div>
         </div>

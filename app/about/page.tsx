@@ -16,7 +16,7 @@ export default function AboutPage() {
           <section>
             <p>
               Irreducibly Human is a 5-course series from Bear Brown &amp; Company.
-              Each course develops a specific tier of human
+              Each course develops a specific facet of human
               intelligence that AI cannot replicate. The series asks: what remains irreducibly
               human in an age of increasingly capable AI?
             </p>
@@ -44,19 +44,19 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold mb-4">The Five Courses</h2>
             <ul>
               <li>
-                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-Botspeak" className="text-primary hover:underline">BotSpeak</Link> — Tier 4: Creative Authorship
+                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-Botspeak" className="text-primary hover:underline">BotSpeak</Link> — Facet 4: Creative Authorship
               </li>
               <li>
-                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-Causal-Reasoning" className="text-primary hover:underline">Causal Reasoning</Link> — Tier 5: Causal Reasoning
+                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-Causal-Reasoning" className="text-primary hover:underline">Causal Reasoning</Link> — Facet 5: Causal Reasoning
               </li>
               <li>
-                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-Ethical-Play" className="text-primary hover:underline">Ethical Play</Link> — Tier 3: Ethical Play
+                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-Ethical-Play" className="text-primary hover:underline">Ethical Play</Link> — Facet 3: Ethical Play
               </li>
               <li>
-                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-AImagineering" className="text-primary hover:underline">AIMagineering</Link> — Tier 4: Creative Authorship
+                <Link href="/notes/Irreducibly-Human/Irreducibly-Human-AImagineering" className="text-primary hover:underline">AIMagineering</Link> — Facet 4: Creative Authorship
               </li>
               <li>
-                <Link href="/notes/Embodied-Teaching/Irreducibly-Human-Embodied-Teaching" className="text-primary hover:underline">Embodied Teaching</Link> — Tier 2: Embodied Teaching
+                <Link href="/notes/Embodied-Teaching/Irreducibly-Human-Embodied-Teaching" className="text-primary hover:underline">Embodied Teaching</Link> — Facet 2: Embodied Teaching
               </li>
             </ul>
           </section>

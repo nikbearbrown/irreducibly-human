@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Irreducibly Human: What AI Can and Can't Do — Project documentation</title>
-  <meta name="description" content="Master reference document for the Irreducibly Human curriculum series. Covers the seven-tier intelligence taxonomy, complete course inventory, production pipeline, and open action items as of March 2026.">
-  <meta name="keywords" content="Irreducibly Human, AI education, human intelligence taxonomy, causal reasoning, Nik Bear Brown, AI fluency, Tier 4 intelligence, metacognitive supervisory intelligence, curriculum design, graduate engineering course">
+  <meta name="description" content="Master reference document for the Irreducibly Human curriculum series. Covers the seven-facet intelligence taxonomy, complete course inventory, production pipeline, and open action items as of March 2026.">
+  <meta name="keywords" content="Irreducibly Human, AI education, human intelligence taxonomy, causal reasoning, Nik Bear Brown, AI fluency, Facet 4 intelligence, metacognitive supervisory intelligence, curriculum design, graduate engineering course">
 
   <style>
     :root {
@@ -232,9 +232,9 @@
     .badge-pending { background: rgba(192,57,43,0.12);  color: var(--bb-3); border: 1px solid var(--bb-3); }
     .badge-urgent  { background: var(--bb-3); color: var(--bb-8); }
 
-    .tier-grid { display: grid; gap: 12px; margin: 20px 0; }
-    .tier-card { border: 1px solid var(--bb-7); padding: 16px 20px; }
-    .tier-card .tier-num {
+    .facet-grid { display: grid; gap: 12px; margin: 20px 0; }
+    .facet-card { border: 1px solid var(--bb-7); padding: 16px 20px; }
+    .facet-card .facet-num {
       font-family: 'Courier New', monospace;
       font-size: 10px;
       color: var(--bb-6);
@@ -242,15 +242,15 @@
       text-transform: uppercase;
       margin-bottom: 4px;
     }
-    .tier-card h4 { margin: 0 0 6px; font-size: 0.9rem; color: var(--bb-1); }
-    .tier-card .tier-desc { font-size: 13px; color: var(--bb-1); margin-bottom: 8px; }
-    .tier-card .tier-ai { font-size: 12px; font-family: 'Courier New', monospace; }
-    .tier-card .course-marker { font-size: 11px; color: var(--bb-6); margin-top: 6px; font-style: italic; }
-    .tier-card.superhuman  { border-left: 4px solid var(--bb-3); }
-    .tier-card.catching-up { border-left: 4px solid var(--bb-5); }
-    .tier-card.simulates   { border-left: 4px solid var(--bb-4); }
-    .tier-card.poor        { border-left: 4px solid var(--bb-2); }
-    .tier-card.absent      { border-left: 4px solid var(--bb-1); }
+    .facet-card h4 { margin: 0 0 6px; font-size: 0.9rem; color: var(--bb-1); }
+    .facet-card .facet-desc { font-size: 13px; color: var(--bb-1); margin-bottom: 8px; }
+    .facet-card .facet-ai { font-size: 12px; font-family: 'Courier New', monospace; }
+    .facet-card .course-marker { font-size: 11px; color: var(--bb-6); margin-top: 6px; font-style: italic; }
+    .facet-card.superhuman  { border-left: 4px solid var(--bb-3); }
+    .facet-card.catching-up { border-left: 4px solid var(--bb-5); }
+    .facet-card.simulates   { border-left: 4px solid var(--bb-4); }
+    .facet-card.poor        { border-left: 4px solid var(--bb-2); }
+    .facet-card.absent      { border-left: 4px solid var(--bb-1); }
 
     .tool-grid {
       display: grid;
@@ -359,10 +359,10 @@
     <a href="#one-sentence">One-sentence version</a>
 
     <span class="nav-label">Architecture</span>
-    <a href="#taxonomy">The seven tiers</a>
+    <a href="#taxonomy">The seven facets</a>
     <a href="#series">Core series</a>
     <a href="#companions">Companion books</a>
-    <a href="#tier-map">Tier coverage map</a>
+    <a href="#facet-map">Facet coverage map</a>
 
     <span class="nav-label">Status</span>
     <a href="#book-status">Book inventory</a>
@@ -417,68 +417,68 @@
       <span class="section-anchor" id="taxonomy"></span>
       <div class="section-header">
         <span class="section-number">02</span>
-        <h2>The seven-tier taxonomy</h2>
+        <h2>The seven-facet framework</h2>
       </div>
 
-      <p>The taxonomy organizes human intelligence into seven tiers by what machines can and cannot do. This is not an academic classification — it is a triage. Where machines are strongest, training humans to compete directly is malpractice. Where machines are weakest (Tiers 4, 5, 7), education needs to rebuild from scratch.</p>
+      <p>The taxonomy organizes human intelligence into seven facets by what machines can and cannot do. This is not an academic classification — it is a triage. Where machines are strongest, training humans to compete directly is malpractice. Where machines are weakest (Facets 4, 5, 7), education needs to rebuild from scratch.</p>
 
-      <p>The taxonomy extends Howard Gardner's multiple intelligences framework, which was built before machines became capable and did not need to ask which intelligences technology endangered. Gardner's framework is a framework of individuals. These tiers add the supervisory layer (Tier 4), the causal layer (Tier 5), and the collective layer (Tier 6) — none of which any individual-focused framework can account for.</p>
+      <p>The taxonomy extends Howard Gardner's multiple intelligences framework, which was built before machines became capable and did not need to ask which intelligences technology endangered. Gardner's framework is a framework of individuals. These facets add the supervisory layer (Facet 4), the causal layer (Facet 5), and the collective layer (Facet 6) — none of which any individual-focused framework can account for.</p>
 
-      <div class="tier-grid">
+      <div class="facet-grid">
 
-        <div class="tier-card superhuman">
-          <div class="tier-num">Tier 1</div>
+        <div class="facet-card superhuman">
+          <div class="facet-num">Facet 1</div>
           <h4>Pattern &amp; Association</h4>
-          <p class="tier-desc">Linguistic intelligence, logical-mathematical reasoning, musical pattern recognition, spatial reasoning, naturalistic categorization, encyclopedic recall and associative lookup.</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-3)">Superhuman.</strong> Teach humans to use these tools, not replicate them.</div>
+          <p class="facet-desc">Linguistic intelligence, logical-mathematical reasoning, musical pattern recognition, spatial reasoning, naturalistic categorization, encyclopedic recall and associative lookup.</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-3)">Superhuman.</strong> Teach humans to use these tools, not replicate them.</div>
           <div class="course-marker">Course: AI Literacy, Fluency, and Trust (Book 1)</div>
         </div>
 
-        <div class="tier-card catching-up">
-          <div class="tier-num">Tier 2</div>
+        <div class="facet-card catching-up">
+          <div class="facet-num">Facet 2</div>
           <h4>Embodied &amp; Sensorimotor</h4>
-          <p class="tier-desc">Bodily-kinesthetic intelligence (proprioception, physical skill, tool use), spatial-causal prediction of physical consequences, ecological intelligence. The knowledge that lives in the hands, the auditory and tactile feedback through a tool.</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-5)">Weak / emerging.</strong> Humans hold the general case. Robotics improving in narrow domains.</div>
+          <p class="facet-desc">Bodily-kinesthetic intelligence (proprioception, physical skill, tool use), spatial-causal prediction of physical consequences, ecological intelligence. The knowledge that lives in the hands, the auditory and tactile feedback through a tool.</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-5)">Weak / emerging.</strong> Humans hold the general case. Robotics improving in narrow domains.</div>
           <div class="course-marker">Not a course — addressed via Teacher's Guide companion (Companion 1). Nobody stopped teaching woodshop because a language model can describe joinery.</div>
         </div>
 
-        <div class="tier-card simulates">
-          <div class="tier-num">Tier 3</div>
+        <div class="facet-card simulates">
+          <div class="facet-num">Facet 3</div>
           <h4>Social &amp; Personal</h4>
-          <p class="tier-desc">Interpersonal intelligence (reading others, social navigation), intrapersonal intelligence, emotional regulation, cultural intelligence, pedagogical intelligence, moral and ethical reasoning under genuine stakes.</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-4)">Simulates — does not feel.</strong> No stakes, no skin in the game. The danger is not that the output is wrong. The danger is that the capacity atrophies in the person who stops exercising it.</div>
+          <p class="facet-desc">Interpersonal intelligence (reading others, social navigation), intrapersonal intelligence, emotional regulation, cultural intelligence, pedagogical intelligence, moral and ethical reasoning under genuine stakes.</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-4)">Simulates — does not feel.</strong> No stakes, no skin in the game. The danger is not that the output is wrong. The danger is that the capacity atrophies in the person who stops exercising it.</div>
           <div class="course-marker">Courses: Ethical Play (Book 4) + AImagineering (Book 3)</div>
         </div>
 
-        <div class="tier-card poor">
-          <div class="tier-num">Tier 4</div>
+        <div class="facet-card poor">
+          <div class="facet-num">Facet 4</div>
           <h4>Metacognitive &amp; Supervisory</h4>
-          <p class="tier-desc">Plausibility auditing (knowing an answer is wrong before recomputing), problem formulation (deciding what is worth solving), tool orchestration (knowing which tool to use, when, and whether to trust it), interpretive judgment (what does this result mean in this context), executive integration. Gardner never named these. This is the gap.</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-2)">Poor.</strong> The intelligences that oversee all the others. Tier 1 without Tier 4 is a very efficient way to be confidently wrong at scale.</div>
+          <p class="facet-desc">Plausibility auditing (knowing an answer is wrong before recomputing), problem formulation (deciding what is worth solving), tool orchestration (knowing which tool to use, when, and whether to trust it), interpretive judgment (what does this result mean in this context), executive integration. Gardner never named these. This is the gap.</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-2)">Poor.</strong> The intelligences that oversee all the others. Facet 1 without Facet 4 is a very efficient way to be confidently wrong at scale.</div>
           <div class="course-marker">Courses: Conducting AI (Book 5) + AImagineering (Book 3)</div>
         </div>
 
-        <div class="tier-card absent">
-          <div class="tier-num">Tier 5</div>
+        <div class="facet-card absent">
+          <div class="facet-num">Facet 5</div>
           <h4>Causal &amp; Counterfactual</h4>
-          <p class="tier-desc">Interventional reasoning (Pearl Rung 2 — if I do X, what happens?), counterfactual reasoning (Pearl Rung 3 — what would have happened?), causal model formulation (constructing the causal graph itself). Current AI is superhuman at Rung 1 (observation) and nearly absent at Rungs 2 and 3.</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-1)">Absent for formulation; weak for intervention; very weak for counterfactual.</strong></div>
+          <p class="facet-desc">Interventional reasoning (Pearl Rung 2 — if I do X, what happens?), counterfactual reasoning (Pearl Rung 3 — what would have happened?), causal model formulation (constructing the causal graph itself). Current AI is superhuman at Rung 1 (observation) and nearly absent at Rungs 2 and 3.</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-1)">Absent for formulation; weak for intervention; very weak for counterfactual.</strong></div>
           <div class="course-marker">Course: Causal Reasoning (Book 2)</div>
         </div>
 
-        <div class="tier-card absent">
-          <div class="tier-num">Tier 6</div>
+        <div class="facet-card absent">
+          <div class="facet-num">Facet 6</div>
           <h4>Collective &amp; Distributed</h4>
-          <p class="tier-desc">Collective intelligence (groups solving what no individual could — science, markets, democracy), Ubuntu intelligence ("I am because we are"), collaborative synthesis (teams whose output exceeds summed individual ability). Not a property of any individual — emergent from systems of people in relationship. LLMs are a lossy compression of collective human intelligence: they reflect the record, not the practice that generated it.</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-1)">Absent by definition.</strong> The algorithm has access to the literature. It is absent from the practice that generates new knowledge by definition.</div>
+          <p class="facet-desc">Collective intelligence (groups solving what no individual could — science, markets, democracy), Ubuntu intelligence ("I am because we are"), collaborative synthesis (teams whose output exceeds summed individual ability). Not a property of any individual — emergent from systems of people in relationship. LLMs are a lossy compression of collective human intelligence: they reflect the record, not the practice that generated it.</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-1)">Absent by definition.</strong> The algorithm has access to the literature. It is absent from the practice that generates new knowledge by definition.</div>
           <div class="course-marker">Course: The Collective (Book 6)</div>
         </div>
 
-        <div class="tier-card absent">
-          <div class="tier-num">Tier 7</div>
+        <div class="facet-card absent">
+          <div class="facet-num">Facet 7</div>
           <h4>Existential &amp; Wisdom</h4>
-          <p class="tier-desc">Existential intelligence (grappling with meaning, mortality, cosmos), phronesis — Aristotelian practical wisdom (knowing when and how to apply what you know, and when not to; requires stakes and the possibility of loss), narrative identity (making a coherent self from lived experience over time).</p>
-          <div class="tier-ai">AI capability: <strong style="color:var(--bb-1)">Absent.</strong> Requires being alive, mortal, and situated in time. An algorithm has no stakes. It cannot commit because it cannot lose.</div>
+          <p class="facet-desc">Existential intelligence (grappling with meaning, mortality, cosmos), phronesis — Aristotelian practical wisdom (knowing when and how to apply what you know, and when not to; requires stakes and the possibility of loss), narrative identity (making a coherent self from lived experience over time).</p>
+          <div class="facet-ai">AI capability: <strong style="color:var(--bb-1)">Absent.</strong> Requires being alive, mortal, and situated in time. An algorithm has no stakes. It cannot commit because it cannot lose.</div>
           <div class="course-marker">Not a standalone course — the horizon the series points toward. Addressed via AI Sherpa (Companion 2) and the AImagineering Commit stage.</div>
         </div>
 
@@ -500,44 +500,44 @@
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>#</th><th>Full title</th><th>Tagline</th><th>Tier(s)</th></tr>
+            <tr><th>#</th><th>Full title</th><th>Tagline</th><th>Facet(s)</th></tr>
           </thead>
           <tbody>
             <tr>
               <td>Book 1</td>
               <td>AI Literacy, Fluency, and Trust</td>
               <td>The entry point. How to operate the cognitive forklift without being replaced by it.</td>
-              <td>Tier 1</td>
+              <td>Facet 1</td>
             </tr>
             <tr>
               <td>Book 2</td>
               <td>Causal Reasoning</td>
               <td>The identification layer. What causes what, and why no algorithm can answer that for you.</td>
-              <td>Tier 5</td>
+              <td>Facet 5</td>
             </tr>
             <tr>
               <td>Book 3</td>
               <td>AImagineering</td>
               <td>Post-AI design thinking. One week on ideation. The rest on the judgment that makes it matter.</td>
-              <td>Tiers 3, 4, 7 partial</td>
+              <td>Facets 3, 4, 7 partial</td>
             </tr>
             <tr>
               <td>Book 4</td>
               <td>Ethical Play</td>
               <td>Build a game that makes a player feel moral weight. Survive the AI audit. Prove the ethics are in the mechanics.</td>
-              <td>Tier 3 deeply</td>
+              <td>Facet 3 deeply</td>
             </tr>
             <tr>
               <td>Book 5</td>
               <td>Conducting AI</td>
               <td>The five supervisory capacities no algorithm possesses. Hear the wrong note. Choose the piece. Direct the sections.</td>
-              <td>Tier 4 fully</td>
+              <td>Facet 4 fully</td>
             </tr>
             <tr>
               <td>Book 6</td>
               <td>The Collective</td>
               <td>Intelligence that cannot be possessed. Only accomplished. Together.</td>
-              <td>Tier 6</td>
+              <td>Facet 6</td>
             </tr>
           </tbody>
         </table>
@@ -549,41 +549,42 @@
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>#</th><th>Title</th><th>Reader and focus</th><th>Tier addressed</th></tr>
+            <tr><th>#</th><th>Title</th><th>Reader and focus</th><th>Facet addressed</th></tr>
           </thead>
           <tbody>
             <tr>
               <td>Companion 1</td>
               <td>A Teacher's Guide to AI for Embodied Learning</td>
               <td>15 domain chapters: lab science, woodshop, PE, studio art, music, dance, nursing simulation, surgical training, architecture, culinary, theater, physical therapy, early childhood, special education, trades. Each self-contained. Each answering: where does AI help the teacher, and where must the teacher protect what only the body can learn.</td>
-              <td>Tier 2 — via the teacher, not the student</td>
+              <td>Facet 2 — via the teacher, not the student</td>
             </tr>
             <tr>
               <td>Companion 2</td>
               <td>The AI Sherpa: A Practitioner's Guide for Experiential Learning</td>
               <td>Co-op coordinators, clinical placement directors, study abroad advisors, anyone who sends students into the world to learn. Experience maps, living journals, the Sherpa before/during/after. Phronesis cannot be taught in a classroom but it can be scaffolded in the field.</td>
-              <td>Tier 7 — via experience; the horizon the series points toward</td>
+              <td>Facet 7 — via experience; the horizon the series points toward</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <span class="section-anchor" id="tier-map"></span>
-      <h3>Tier coverage map</h3>
+      <span class="section-anchor" id="facet-map"></span>
+      <h3>Facet coverage map</h3>
 
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>Tier</th><th>Name</th><th>AI capability</th><th>Coverage</th></tr>
+            <tr><th>Facet</th><th>Name</th><th>AI capability</th><th>Coverage</th></tr>
           </thead>
           <tbody>
-            <tr><td>Tier 1</td><td>Pattern &amp; Association</td><td>Superhuman</td><td>Book 1: AI Literacy, Fluency, and Trust</td></tr>
-            <tr><td>Tier 2</td><td>Embodied &amp; Sensorimotor</td><td>Weak / emerging</td><td>Companion 1: Teacher's Guide — not a standalone course</td></tr>
-            <tr><td>Tier 3</td><td>Social &amp; Personal</td><td>Simulates, doesn't feel</td><td>Book 4: Ethical Play + Book 3: AImagineering</td></tr>
-            <tr><td>Tier 4</td><td>Metacognitive &amp; Supervisory</td><td>Poor</td><td>Book 5: Conducting AI + Book 3: AImagineering</td></tr>
-            <tr><td>Tier 5</td><td>Causal &amp; Counterfactual</td><td>Weak to absent</td><td>Book 2: Causal Reasoning</td></tr>
-            <tr><td>Tier 6</td><td>Collective &amp; Distributed</td><td>Absent by definition</td><td>Book 6: The Collective</td></tr>
-            <tr><td>Tier 7</td><td>Existential &amp; Wisdom</td><td>Absent — no stakes</td><td>Companion 2: AI Sherpa + AImagineering Commit stage</td></tr>
+            <tr><td>Facet 1</td><td>Pattern &amp; Association</td><td>Superhuman</td><td>Book 1: AI Literacy, Fluency, and Trust</td></tr>
+            <tr><td>Facet 2</td><td>Embodied &amp; Sensorimotor</td><td>Weak / emerging</td><td>Companion 1: Teacher's Guide — not a standalone course</td></tr>
+            <tr><td>Facet 3</td><td>Social &amp; Personal</td><td>Simulates, doesn't feel</td><td>Book 4: Ethical Play + Book 3: AImagineering</td></tr>
+            <tr><td>Facet 4</td><td>Metacognitive &amp; Supervisory</td><td>Poor</td><td>Book 5: Conducting AI + Book 3: AImagineering</td></tr>
+            <tr><td>Facet 5</td><td>Causal &amp; Counterfactual</td><td>Weak to absent</td><td>Book 2: Causal Reasoning</td></tr>
+            <tr><td>Facet 6</td><td>Collective &amp; Distributed</td><td>Absent by definition</td><td>Book 6: The Collective</td></tr>
+            <tr><td>Facet 7</td><td>Existential &amp; Wisdom</td><td>Absent — no stakes</td><td>Companion 2: AI Sherpa + AImagineering Commit stage</td></tr>
           </tbody>
         </table>
       </div>
@@ -894,7 +895,7 @@
       <h3>Documents to paste into a new session</h3>
       <ul class="plain-list">
         <li>This document</li>
-        <li>The seven-tier taxonomy (full table version from "Knowing Enough to Distrust the Machine")</li>
+        <li>The seven-facet framework (full table version from "Knowing Enough to Distrust the Machine")</li>
         <li>Course 1 syllabus (Causal Reasoning — complete)</li>
         <li>AImagineering architecture document (context prompt for new Claude session)</li>
         <li>The Medhavy white-label architecture document</li>

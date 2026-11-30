@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Courses - Irreducibly Human",
-  description: "The Irreducibly Human course sequence from Bear Brown & Company. Each course develops a specific tier of human intelligence that AI cannot replicate.",
+  description: "The Irreducibly Human course sequence from Bear Brown & Company. Each course develops a specific facet of human intelligence that AI cannot replicate.",
 };
 
 const COURSES = [
@@ -13,7 +13,7 @@ const COURSES = [
     description:
       "Fluency in AI communication. How to talk to machines — and know when they're talking past you. Prompt engineering, model limitations, hallucination detection, and the rhetorical gap between human intent and machine output.",
     href: "/notes/Irreducibly-Human/Irreducibly-Human-Botspeak",
-    tier: "Tier 4",
+    facet: "Facet 4",
   },
   {
     title: "Causal Reasoning",
@@ -21,7 +21,7 @@ const COURSES = [
     description:
       "AI finds correlations. Humans build causal models. Counterfactual thinking, interventionist reasoning, and the kind of \"why\" questions that statistical models cannot answer.",
     href: "/notes/Irreducibly-Human/Irreducibly-Human-Causal-Reasoning",
-    tier: "Tier 5",
+    facet: "Facet 5",
   },
   {
     title: "Ethical Play",
@@ -29,7 +29,7 @@ const COURSES = [
     description:
       "Moral reasoning under uncertainty, value pluralism, and the limits of rule-based ethics. Developing the capacity for ethical judgment that cannot be reduced to optimization or alignment.",
     href: "/notes/Irreducibly-Human/Irreducibly-Human-Ethical-Play",
-    tier: "Tier 3",
+    facet: "Facet 3",
   },
   {
     title: "AIMagineering",
@@ -37,7 +37,7 @@ const COURSES = [
     description:
       "Generative AI produces outputs. Humans produce meaning. Creative process, aesthetic judgment, conceptual blending, and the difference between novelty and genuine originality.",
     href: "/notes/Irreducibly-Human/Irreducibly-Human-AImagineering",
-    tier: "Tier 4",
+    facet: "Facet 4",
   },
   {
     title: "Embodied Teaching",
@@ -45,7 +45,7 @@ const COURSES = [
     description:
       "Teaching is irreducibly human. Presence, improvisation, emotional attunement, and the embodied skills that make mentorship effective — none of which transfer to a language model.",
     href: "/notes/Embodied-Teaching/Irreducibly-Human-Embodied-Teaching",
-    tier: "Tier 2",
+    facet: "Facet 2",
   },
   {
     title: "Conducting AI",
@@ -53,7 +53,7 @@ const COURSES = [
     description:
       "The five supervisory capacities: plausibility auditing, problem formulation, tool orchestration, interpretive judgment, and executive integration. The course that teaches you to conduct the orchestra, not play every instrument.",
     href: "/notes/Irreducibly-Human/Irreducibly-Human-Conducting-AI",
-    tier: "Tier 4",
+    facet: "Facet 4",
   },
   {
     title: "The AI Sherpa",
@@ -61,7 +61,7 @@ const COURSES = [
     description:
       "A practitioner's guide for experiential learning. The full 18-chapter arc — from design failure diagnosis through the Sherpa infrastructure to domain field guides for co-op, study abroad, clinical, trades, and corporate early career programs.",
     href: "/notes/AI-Sherpa/Irreducibly-Human-AI-Sherpa",
-    tier: "Guide",
+    facet: "Guide",
   },
 ];
 
@@ -101,7 +101,7 @@ export default function CoursesPage() {
                 {course.title}
               </h2>
               <span className="text-xs font-medium px-2 py-0.5 rounded-full bg-muted text-muted-foreground">
-                {course.tier}
+                {course.facet}
               </span>
             </div>
             <p className="text-sm text-muted-foreground mb-3">

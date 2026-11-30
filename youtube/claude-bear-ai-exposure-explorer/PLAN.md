@@ -57,7 +57,7 @@ Six occupations: 15-1252.00 / 15-1251.00 / 29-1141.00 / 43-4051.00 /
 | # | Pair | Picked on screen via | The story |
 |---|------|---------------------|-----------|
 | 1 | Software Developers vs Computer Programmers | default state | Same field, opposite exposure: design-and-judgment vs implementing specs |
-| 2 | Registered Nurses vs Customer Service Reps | typed search, both slots | Embodied relational care (Tiers 2–3) vs scripted pattern work (Tier 1) |
+| 2 | Registered Nurses vs Customer Service Reps | typed search, both slots | Embodied relational care (Facets 2–3) vs scripted pattern work (Facet 1) |
 | 3 | Graphic Designers vs Carpenters | search + browse drawer | The trap: the predicted design collapse is NOT in the employment data (yet) — discourse vs data |
 
 **FACTCHECK:** employment claims are now VERIFIED against `data/employment.json`
@@ -92,7 +92,7 @@ the showing. Bear signs in.
 |----|------|--------------|-----------------|
 | B01 | CARD | Act card | — |
 | B02 | REMOTION | Job as a bundle of ability bars, not one block | "First, the premise. A job isn't one thing AI can or can't do. It's a bundle of abilities — and exposure depends on which abilities carry the paycheck. That's what this tool measures." |
-| B03 | MANIM | Seven-tier isotype strip, 4–7 terracotta | "The lens is a seven-tier map of human intelligence. Machines own the bottom tier. The top four — judgment, causal reasoning, collective work, wisdom — they haven't reached. Keep that map in mind." |
+| B03 | MANIM | Seven-facet isotype strip, 4–7 terracotta | "The lens is a seven-facet map of human intelligence. Machines are strongest in pattern and association. The curriculum focuses on four other facets: supervision and judgment, causal reasoning, collective work, and wisdom. Keep that map in mind." |
 | B04 | SITE | `SiteChrome`: page assembles — header, title, intro; slow settle | "This is the AI Exposure Explorer. Two occupations, two charts, public data. Built by Abisha Vadukoot, Mickey Davidovic, and Nik Bear Brown on O*NET and Bureau of Labor Statistics numbers." |
 | B05 | SITE | `PickerSim`: cursor circles the brass box, hovers slot 1, dropdown peeks | "The controls are one box: pick Occupation one, pick Occupation two. Search by name, search by code, or browse all thousand of them. Everything on screen follows from that pair." |
 
@@ -105,7 +105,7 @@ the showing. Bear signs in.
 | B09 | SITE | Camera pushes to the x-axis; milestone labels pop sequentially, terracotta ring | "Those labels under the axis are AI milestones — major model releases, coding assistants. They're the timeline the employment lines get read against. That's the question the chart puts in front of you." |
 | B10 | REMOTION | "A timeline is a question, not a verdict" pattern | "And be careful: milestones next to a falling line is correlation. The chart lets you ask whether AI bent the curve. It does not settle it. Tools that pretend otherwise are lying to you." |
 | B11 | MANIM | Full-range programmer curve: 230 (2000) → 48 (2024), pre/post-2018 shading | "Now the fine print. Zoom out and the programmer line has been falling since two thousand one — offshoring, reclassification, the cloud. Most of the slide predates the chatbots. AI may be accelerating this. It did not start it." |
-| B12 | REMOTION | Spec→code conveyor vs design/judgment loop | "Programmers, in the government's definition, implement specifications someone else wrote. Developers decide what to build, why, and whether it's working. One is Tier one work. The other lives in Tiers four and five." |
+| B12 | REMOTION | Spec→code conveyor vs design/judgment loop | "Programmers, in the government's definition, implement specifications someone else wrote. Developers decide what to build, why, and whether it's working. One is Facet one work. The other lives in Facets four and five." |
 | B13 | SITE | `EmploymentSim`: camera to the dotted 2019–2020 gap; terracotta underline on the legend note | "One honesty note baked in: dotted segments are data gaps, and it says so — Software Developers wasn't even tracked separately for two years. The chart shows its seams instead of painting over them." |
 
 ### ACT III — Chart 2: Abilities
@@ -115,9 +115,9 @@ the showing. Bear signs in.
 | B15 | MANIM | Ability bar 0→7, LV scale | "Chart two switches sources: O*NET, the Labor Department's occupation database. Every job gets scored on dozens of human abilities, zero to seven. Not vibes — structured surveys of people actually doing the work." |
 | B16 | SITE | `AbilitiesSim`: COMPARISON mode, both profiles fade in overlaid | "In comparison mode you see both ability profiles overlaid. Where the lines hug, the jobs need the same human machinery. Where they split, you're looking at the reason chart one tore apart." |
 | B17 | SITE | Cursor clicks TOP DIFFERENCES; rows re-sort with animation | "Flip to Top Differences and the chart does the sorting for you: the abilities where these two jobs disagree most, ranked. This is the fastest way to read any pair. Start here." |
-| B18 | REMOTION | Abilities→tiers mapping, judgment-family rows terracotta | "Now overlay the tier map. Originality, problem sensitivity, deductive reasoning — Tier four and five territory. Finger dexterity, near vision — embodied Tier two. The ability names tell you which tier pays the salary." |
+| B18 | REMOTION | Abilities→facets mapping, judgment-family rows terracotta | "Now overlay the facet map. Originality, problem sensitivity, deductive reasoning — Facet four and five territory. Finger dexterity, near vision — embodied Facet two. The ability names tell you which facet pays the salary." |
 | B19 | SITE | `AbilitiesSim`: glossary opens; a definition highlights | "Every ability name is defined — open the glossary and 'problem sensitivity' stops being jargon: telling when something is wrong or likely to go wrong. Read three definitions and the chart starts talking." |
-| B20 | MANIM | State card: reading rule | "So here's the reading rule for the whole tool: the more a job's top abilities sit in the pattern tier, the more exposed it is. The more they sit in Tiers four through seven, the safer the ground." |
+| B20 | MANIM | State card: reading rule | "So here's the reading rule for the whole tool: the more a job's top abilities sit in the pattern facet, the more exposed it is. The more they sit in Facets four through seven, the safer the ground." |
 | B21 | CARD | Spark-line: "The ability mix IS the exposure." | — |
 
 ### ACT IV — Nurses vs Customer Service Reps
@@ -127,7 +127,7 @@ the showing. Bear signs in.
 | B23 | SITE | `PickerSim`: clears slot 1, types "registered n…", picks; types "customer…", picks; `EmploymentSim` redraws | "New pair, one search each: Registered Nurses against Customer Service Representatives. Both jobs are talking to people all day. The employment lines say the economy doesn't think they're remotely the same." *(verify)* |
 | B24 | MANIM | Recreated curves; 2023→2024 CSR step highlighted | "Nursing climbs through everything — a pandemic, a hiring freeze, every model release. Eleven percent up. Customer service drifts below its baseline, and the newest year of data is its steepest drop yet — right as scripted chat got good. Correlation. But a pointed one." |
 | B25 | SITE | `AbilitiesSim`: TOP DIFFERENCES for the pair, top rows ringed | "Top Differences explains it. The nurse's lead: assisting and caring, physical work near people, judgment under uncertainty. The rep's profile leans on exactly the abilities a language model fakes best — scripted response, pattern lookup." |
-| B26 | REMOTION | Hands + presence vs headset + script | "A nurse's job is Tier two and three — a body in a room, trust, hands. You can't download that. A script you read off a screen? That IS the training data." |
+| B26 | REMOTION | Hands + presence vs headset + script | "A nurse's job is Facet two and three — a body in a room, trust, hands. You can't download that. A script you read off a screen? That IS the training data." |
 | B27 | CARD | Spark-line: "Talking to people isn't one skill." | — |
 
 ### ACT V — Graphic Designers vs Carpenters (the chart that refuses to panic)
@@ -137,7 +137,7 @@ the showing. Bear signs in.
 | B29 | SITE | `PickerSim` types "graphic…"; `DrawerSim` opens for Carpenters — browse, group, "as Occ 2"; `EmploymentSim` redraws | "Last pair, and it's a trap. Graphic Designers against Carpenters — one from search, one from the browse drawer. Everyone knows image generators came for design. So watch the employment data agree… except it doesn't." |
 | B30 | MANIM | Curves, generative-image milestone tick emphasized | "The designer line wobbles where image generation arrives. The carpenter line barely registers that AI exists. Nobody's model swings a hammer on a wet roof in February." *(verify)* |
 | B31 | SITE | `AbilitiesSim`: TOP DIFFERENCES; dexterity/stamina vs visualization/originality ringed | "The ability chart shows the split: the carpenter's edge is entirely embodied — dexterity, strength, spatial work in the physical world. The designer's profile concentrates in visualization and originality — production abilities the generators target first." |
-| B32 | REMOTION | "Production ≠ Direction" — output stack vs taste/brief/judgment | "The nuance: what's exposed is design PRODUCTION — comps, variations, assets. Design judgment — reading a client, knowing which of forty options is right and why — that's Tier four. The title survives; the task list doesn't." |
+| B32 | REMOTION | "Production ≠ Direction" — output stack vs taste/brief/judgment | "The nuance: what's exposed is design PRODUCTION — comps, variations, assets. Design judgment — reading a client, knowing which of forty options is right and why — that's Facet four. The title survives; the task list doesn't." |
 | B33 | MANIM | Isotype inversion: desks vs hammers, exposure shading flipped | "So the clean hierarchy — creative work safe, manual work doomed — inverts. Exposure doesn't follow prestige. It follows the ability mix. That's the tool's whole argument, drawn by two jobs." |
 
 ### ACT VI — Play With It

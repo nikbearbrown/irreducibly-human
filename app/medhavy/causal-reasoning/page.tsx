@@ -5,7 +5,7 @@ import SecondaryButton from "@/components/ui/secondary-button";
 
 export const metadata: Metadata = {
   title: "Causal Reasoning and World Modeling - Irreducibly Human",
-  description: "Tier 5 depth. DAG construction, the backdoor criterion, and the identification layer. Students build defensible causal models.",
+  description: "Focus: Facet 5. DAG construction, the backdoor criterion, and the identification layer. Students build defensible causal models.",
 };
 
 export default function CausalReasoningPage() {
@@ -14,10 +14,10 @@ export default function CausalReasoningPage() {
       <div className="max-w-4xl mx-auto">
         {/* ===== HERO SECTION ===== */}
         <div className="mb-16">
-          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 2 · Tier 5</p>
+          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-3">Course 2 · Facet 5</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Causal Reasoning and World Modeling</h1>
           <p className="text-xl text-muted-foreground mb-8">
-            AI finds correlations. Humans build causal models. This course operates at Tier 5 — the deepest level in the series — because causal reasoning is the capacity that most decisively separates human cognition from statistical pattern matching.
+            AI finds correlations. Humans build causal models. This course focuses on Facet 5: causal and counterfactual reasoning.
           </p>
           <div className="relative w-full aspect-video rounded-lg overflow-hidden mb-8">
             <iframe
@@ -63,7 +63,7 @@ export default function CausalReasoningPage() {
               </p>
 
               <p>
-                This is where the course reaches Tier 5. Students must reason about confounding, collider bias, and mediation — concepts that require genuine counterfactual thinking. No current AI system can construct a defensible causal model from scratch, because doing so requires knowledge of the world that is not contained in the data.
+                This is where students apply Facet 5. Students must reason about confounding, collider bias, and mediation — concepts that require genuine counterfactual thinking. No current AI system can construct a defensible causal model from scratch, because doing so requires knowledge of the world that is not contained in the data.
               </p>
 
               <div className="grid md:grid-cols-2 gap-6 my-8">

@@ -3,7 +3,7 @@ export const workLexiconLinks = {
   draft: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/Papers/irreducibly-human-work-lexicon-an-auditable-vocabulary-for-matching-skills-across-job-postings-and-curricula/critiq-output/work-lexicon-draft.md',
   critique: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/Papers/irreducibly-human-work-lexicon-an-auditable-vocabulary-for-matching-skills-across-job-postings-and-curricula/critiq-output/work-lexicon-review.md',
   repository: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon',
-  replication: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/tree/main/replication',
+  replication: 'https://github.com/nikbearbrown/irreducibly-human-work-lexicon/tree/9e6fb2b4f125b22c45bc4d0ccd074e1c3189cfcf/replication',
 } as const
 
 type Paper = {

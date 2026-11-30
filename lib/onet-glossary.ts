@@ -121,7 +121,7 @@ export const GLOSSARY_ENTRIES: GlossaryEntry[] = [
 ]
 
 // ---------------------------------------------------------------------------
-// Interpretive framing (drafted from README.md's seven-tier taxonomy of human
+// Interpretive framing (drafted from README.md's seven-facet framework of human
 // cognition "sorted by machine capability"). REVIEW WORDING before shipping —
 // this layers the site's argument onto neutral O*NET data, so it must read as
 // the program's framing, not an invented automation score.
@@ -153,17 +153,17 @@ export const CHART_THESIS_INTRO =
   'from automation: the capacities hardest for AI to replicate (judgment, causal reasoning, and embodied or ' +
   'collective know-how) sit largely above what these measures capture.'
 
-// Level B — one line per ability category, tied to the taxonomy's tiers and its
+// Level B — one line per ability category, tied to the taxonomy's facets and its
 // stated AI-capability level. Keyed by lowercased category.
 export const CATEGORY_THESIS: Record<string, string> = {
   cognitive:
-    'Pattern, language, recall, and calculation. Machines are strongest here (Tier 1), so high demand does not mean hard to automate.',
+    'Pattern, language, recall, and calculation. Machines are strongest here (Facet 1), so high demand does not mean hard to automate.',
   psychomotor:
-    'Coordinated mind-and-body movement and dexterity. Embodied skill (Tier 2): robotics is narrow and does not hold the general case.',
+    'Coordinated mind-and-body movement and dexterity. Embodied skill (Facet 2): robotics is narrow and does not hold the general case.',
   physical:
-    'Strength, stamina, and whole-body coordination. Embodied capacity (Tier 2) that machines assist but rarely replicate broadly.',
+    'Strength, stamina, and whole-body coordination. Embodied capacity (Facet 2) that machines assist but rarely replicate broadly.',
   sensory:
-    'Seeing, hearing, and telling signals apart. Perception (Tier 2): reliable in narrow settings, weak in the general case.',
+    'Seeing, hearing, and telling signals apart. Perception (Facet 2): reliable in narrow settings, weak in the general case.',
 }
 
 export function lookupCategoryThesis(category: string | null | undefined): string | null {
