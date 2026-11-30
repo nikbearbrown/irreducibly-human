@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { neon } from '@neondatabase/serverless'
 import path from 'path'
 import { scanCourses, scanLessons } from '@/lib/courses'
-import { researchBaseUrl, researchPapers } from '@/lib/research-papers'
+import { researchBaseUrl, researchEntries } from '@/lib/research-papers'
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://irreduciblyhuman.xyz'
 
@@ -101,7 +101,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const researchUrls: MetadataRoute.Sitemap = [
     { url: `${researchBaseUrl}/research`, changeFrequency: 'monthly', priority: 0.8 },
-    ...researchPapers.map(({ slug }) => ({
+    ...researchEntries.map(({ slug }) => ({
       url: `${researchBaseUrl}/research/${slug}`, changeFrequency: 'monthly' as const, priority: 0.7,
     })),
   ]
