@@ -163,6 +163,55 @@ const organizationPapers: readonly Study[] = [
   },
 ]
 
+const frictionalPapers: readonly Study[] = [
+  {
+    slug: 'frictional-measuring-the-struggle',
+    title: 'Frictional: Measuring the Struggle',
+    subtitle: 'Without Scoring the Learner',
+    status: 'Revised conceptual manuscript · Original preprint retained',
+    summary: 'A framework for using evidence of how work was made without turning visible effort into a score for the learner.',
+    question: 'What can a finished artifact, a revision, or a later performance task actually tell us about what someone can do?',
+    approach: 'Tie each observation to a specific artifact or checkpoint, record what it supports, and document plausible alternative explanations. Use a separate performance task when the claim is about what someone can do independently.',
+    evidence: 'The revision makes a conceptual argument and proposes studies. It reports no new experiment or classroom result and does not validate a measure of learning.',
+    links: [
+      { label: 'Read the revised conceptual manuscript', href: 'https://github.com/nikbearbrown/frictional-measuring-the-struggle/blob/main/paper/rough-draft.md' },
+      { label: 'Read the critique', href: 'https://github.com/nikbearbrown/frictional-measuring-the-struggle/blob/main/critiq-output/frictional-measuring-the-struggle-review.md' },
+      { label: 'Read the original preprint', href: 'https://github.com/nikbearbrown/frictional-measuring-the-struggle/blob/main/paper/preprint.md' },
+      { label: 'Browse the repository', href: 'https://github.com/nikbearbrown/frictional-measuring-the-struggle' },
+    ],
+  },
+  {
+    slug: 'auditing-the-making',
+    title: 'Auditing the Making',
+    subtitle: 'Testing an Agent-Run Repository Audit on Synthetic Evidence',
+    status: 'Synthetic benchmark protocol · No results',
+    summary: 'A proposed benchmark that tests whether the Frictional audit can recover known facts from fictional repositories and say when evidence is missing.',
+    question: 'Can the audit find facts specified in advance without inventing conclusions a repository cannot support?',
+    approach: 'Build fictional repositories with expected findings recorded before running the audit. Compare versions with different evidence available, and measure detection, unsupported claims, abstention, repeatability, and cost separately.',
+    evidence: 'The manuscript is a protocol. It reports no benchmark performance and cannot establish that repository evidence measures learning or improves assessment.',
+    links: [
+      { label: 'Read the benchmark protocol', href: 'https://github.com/nikbearbrown/auditing-the-making/blob/main/paper/rough-draft.md' },
+      { label: 'Read the critique', href: 'https://github.com/nikbearbrown/auditing-the-making/blob/main/critiq-output/auditing-the-making-review.md' },
+      { label: 'Browse the repository', href: 'https://github.com/nikbearbrown/auditing-the-making' },
+    ],
+  },
+  {
+    slug: 'process-evidence-in-practice',
+    title: 'Process Evidence in Practice',
+    subtitle: 'Post-Grade Review of Consented Student Projects',
+    status: 'Proposed classroom protocol · No approvals or results reported',
+    summary: 'A proposed study of how an instructor interprets a Frictional report on consenting students’ projects after grades are posted.',
+    question: 'Which observations can an instructor verify, and when does seeing the audit report change a descriptive review note or suggest a better follow-up question?',
+    approach: 'Under an approved protocol, compare an instructor’s review of permitted project materials with a second review that includes a de-identified Frictional report. Keep participation and analysis separate from grading.',
+    evidence: 'The draft reports no institutional determination or approval, recruitment, consent, data access, or findings. This design cannot estimate effects on grades, grading time, or learning.',
+    links: [
+      { label: 'Read the proposed classroom protocol', href: 'https://github.com/nikbearbrown/process-evidence-in-practice/blob/main/paper/rough-draft.md' },
+      { label: 'Read the critique', href: 'https://github.com/nikbearbrown/process-evidence-in-practice/blob/main/critiq-output/process-evidence-in-practice-review.md' },
+      { label: 'Browse the repository', href: 'https://github.com/nikbearbrown/process-evidence-in-practice' },
+    ],
+  },
+]
+
 const researchBriefs: readonly Study[] = [
   {
     slug: 'treating-ai-as-a-macro-shock',
@@ -184,8 +233,9 @@ export const researchSections = [
   { id: 'seven-facets-and-lexicon', title: 'Seven facets, skills, and curricula', entries: corePapers },
   { id: 'occupations-and-careers', title: 'Occupations and early careers', entries: workPapers },
   { id: 'organizations-and-hiring', title: 'Organizations and hiring', entries: organizationPapers },
+  { id: 'frictional', title: 'Frictional: process evidence and learning', entries: frictionalPapers },
   { id: 'research-briefs', title: 'Research briefs', entries: researchBriefs },
 ] as const
 
-export const researchPapers: readonly Study[] = [...corePapers, ...workPapers, ...organizationPapers]
+export const researchPapers: readonly Study[] = [...corePapers, ...workPapers, ...organizationPapers, ...frictionalPapers]
 export const researchEntries: readonly Study[] = [...researchPapers, ...researchBriefs]

@@ -15,7 +15,7 @@ export default function ResearchPage() {
         <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-muted-foreground">Irreducibly Human</p>
         <h1 className="text-4xl font-bold tracking-tight md:text-6xl">Research papers</h1>
         <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
-          Working papers on human capabilities, how AI affects jobs, and what employers and courses ask people to do.
+          Working papers on human capabilities, how AI affects jobs, and what the evidence can tell us about work and learning.
           Each entry links to the current draft or brief and explains what the evidence supports.
         </p>
       </header>
